@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hip_exo_ext"
+version = "0.0.1"
+description = "Isaac Lab 外部扩展骨架：髋部外骨骼辅助策略（未在 GPU 上验证）"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["src"]

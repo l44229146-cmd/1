@@ -1,0 +1,41 @@
+# 大文件与可再生产物不入 Git（备份方案见 cloud-prep/docs/02_Git同步流程.md）
+# 注意：.gitignore 只对"尚未被跟踪"的文件生效；walking_sim/ 下已入库的 models、results 不受影响。
+
+# Python / 环境
+__pycache__/
+*.py[cod]
+.venv/
+.venv-*/
+env_isaaclab/
+*.egg-info/
+
+# 训练产物
+logs/
+outputs/
+runs/
+wandb/
+tensorboard/
+checkpoints/
+cloud-prep/results/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.npz
+*.usd
+*.usda
+*.usdc
+
+# 云端下载的备份包
+*.tar.gz
+*.tgz
+backups/
+
+# 密钥与本机配置（任何情况下都不要提交）
+.env
+*.pem
+id_rsa*
+id_ed25519*
+*.key
+secrets/
