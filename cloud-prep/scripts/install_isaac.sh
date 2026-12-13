@@ -2,7 +2,7 @@
 # 安装 Isaac Sim（pip）+ Isaac Lab（源码）。未在 GPU 实例上验证过。
 # 命令来源：Isaac Lab v2.3.x 官方 pip 安装文档
 #   https://isaac-sim.github.io/IsaacLab/v2.3.2/source/setup/installation/pip_installation.html
-# 版本组合（待用户确认，见 docs/03_待确认事项.md）：Isaac Lab v2.3.2 / Isaac Sim 5.1.0 / Python 3.11 / torch 2.7.0+cu128
+# 版本组合（已定稿；若老师另行指定版本则可改）：Isaac Lab v2.3.2 / Isaac Sim 5.1.0 / Python 3.11 / torch 2.7.0+cu128
 # 可用环境变量覆盖：ISAACLAB_TAG ENV_NAME INSTALL_DIR
 set -euo pipefail
 
